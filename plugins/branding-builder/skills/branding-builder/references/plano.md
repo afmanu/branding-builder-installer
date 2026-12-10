@@ -14,6 +14,7 @@ Logos y lockups · símbolo · color, tipografía y tokens · iconos de app y fa
 | Redes: no o sin respuesta | Sin grupos Redes ni Banners ni mockup de perfil. Avatares, OG e iconos se quedan, en Iconos |
 | Material impreso | Las piezas pedidas (cartel, folleto, packaging…) en el grupo Papeleria, en PDF con sangrado |
 | Presentaciones frecuentes | Separadores y diapositivas extra (datos, cita, equipo) y oferta de un artifact de Slides editable |
+| Presentaciones comerciales | Además, plantilla de propuesta para clientes en Slides (6 diapositivas con notas), según `propuesta-comercial.md` |
 | App o producto digital | Componentes ampliados (navegación, alerta, tabla, modal) e iconos de app en todos los fondos |
 | Submarcas | Lockup y color de acento de cada submarca, con su sección en el README y en el manual |
 
@@ -45,7 +46,7 @@ Logos y lockups · símbolo · color, tipografía y tokens · iconos de app y fa
 | Manual | `s` | `SIGLA-Manual-de-Marca.pdf` (12–18 páginas, 16:9) |
 | OnePager | `s` | Siempre, en toda marca. `SIGLA-one-pager-A4.pdf` (A4 vertical, una cara, desde `one-pager.html`) · `SIGLA-one-pager-A4_794x1123.png` como vista previa |
 | Papeleria | `m` | Base. `SIGLA-membrete-A4.pdf` (`membrete-a4.html`) y su PNG de vista previa · `SIGLA-firma-email_<W>x<H>.png` (`firma-email.html`), con su HTML en un bloque de código dentro del README del grupo · impresos extra, factura o presupuesto si se piden |
-| Presentaciones | `l` | Base. Portada, separador y diapositiva de contenido 16:9 en PNG (`SIGLA-presentacion-<tipo>_1920x1080.png`) y la plantilla completa en PDF. Si quiere una plantilla editable, ofrece aparte un artifact de Slides |
+| Presentaciones | `l` | Base. Portada, separador y diapositiva de contenido 16:9 en PNG (`SIGLA-presentacion-<tipo>_1920x1080.png`) y la plantilla completa en PDF. Si quiere una plantilla editable, ofrece aparte un artifact de Slides. Con presentaciones comerciales, también `SIGLA-propuesta-plantilla_1920x1080.pdf` y el enlace a su artifact de Slides |
 
 Los nombres con el tamaño al final (`_1080x1080`, `_1000`, `_4000px`) permiten que `render.py` sepa a qué tamaño renderizar y que `indice.py` los ordene. En los banners, además, `banners.py comprobar` reconoce la red por el nombre y comprueba tamaño, proporción y peso.
 

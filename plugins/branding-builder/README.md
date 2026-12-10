@@ -8,7 +8,7 @@ Todos los kits tienen la misma estructura y la misma **base obligatoria**: logos
 
 1. ¿Redes sociales? ¿En qué canales? Activa posts, story, banners de perfil, miniaturas y mockup de perfil.
 2. ¿Material impreso además de la papelería? Activa cartelería, folletos o packaging.
-3. ¿Presentaciones frecuentes? Activa diapositivas extra y una plantilla de Slides editable.
+3. ¿Presentaciones frecuentes? Activa diapositivas extra y una plantilla de Slides editable. Si son comerciales, añade la plantilla de propuesta para clientes.
 4. ¿App o producto digital? Activa componentes ampliados.
 5. ¿Submarcas? Activa sus lockups y acentos.
 
@@ -55,6 +55,10 @@ Scripts incluidos (Python, en la skill principal): comprobación del entorno, es
 ## One pager
 
 Toda marca sale con un one pager A4 vertical (PDF y vista previa PNG) hecho con `templates/piezas/one-pager.html`: titular con la promesa, resumen, cómo trabaja en 3 pasos, para quién, qué se lleva el cliente y una llamada a la acción con el contacto. Los textos salen de la plataforma.
+
+## Propuesta comercial
+
+Si la marca hace presentaciones comerciales (o lo pides con `/branding-cambio`), el kit añade una plantilla de propuesta para clientes en Slides: portada con titular de beneficio, qué se vende con tres beneficios, precio con condiciones y equipo, temario en escalera, dos decisiones para arrancar y una diapositiva oculta con lo que viene después. Cada diapositiva lleva una nota que explica qué va ahí. El método está en `references/propuesta-comercial.md`.
 
 ## Banners de perfil
 

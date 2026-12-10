@@ -7,7 +7,7 @@ description: >
   "identidad visual", "manual de marca", "rebranding" o "naming", y cuando las skills branding-nuevo,
   branding-retomar o branding-cambio la cargan.
 metadata:
-  version: "0.4.0"
+  version: "0.5.0"
 ---
 
 # Branding Builder
@@ -29,6 +29,7 @@ Todas las rutas son relativas a la carpeta de esta skill (la que se indica al ca
 | `references/publicacion.md` | Publicar el Design System (o la alternativa) y entregar el ZIP |
 | `references/calidad-y-continuidad.md` | Estado y decisiones, retomar, feedback, revisión de calidad, cierre y checklist |
 | `references/herramientas.md` | Qué instalar, para qué y con qué comando |
+| `references/propuesta-comercial.md` | Plantilla de propuesta para clientes: estructura y reglas de cada diapositiva |
 
 | Script (`scripts/`) | Qué hace |
 |---|---|

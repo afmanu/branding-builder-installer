@@ -3,9 +3,9 @@ name: branding-cambio
 description: >
   Cambia o amplía un brand kit ya publicado con el plugin branding-builder (modo C). Se usa cuando el
   usuario escribe "/branding-cambio", "añade colores de acento al kit", "cambia el logo del brand kit",
-  "añade una plantilla de LinkedIn al kit", "añade el banner de X" o pide modificar un Design System de marca existente.
+  "añade una plantilla de LinkedIn al kit", "añade el banner de X", "añade una plantilla de propuesta al kit" o pide modificar un Design System de marca existente.
 metadata:
-  version: "0.3.0"
+  version: "0.4.0"
 ---
 
 # Cambiar un kit publicado
