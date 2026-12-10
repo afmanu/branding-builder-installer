@@ -8,12 +8,10 @@ Este repositorio es un catálogo de plugins (marketplace) llamado `afmanu-brandi
 
 ## Instalación
 
-> El repositorio es privado: para instalarlo necesitas acceso a él en GitHub (pide que te inviten como colaborador).
-
 ### En la app de Claude (web, escritorio y Cowork)
 
 1. Abre **Customize** → **Plugins**.
-2. Añade un marketplace desde GitHub con `afmanu/branding-builder` (o `https://github.com/afmanu/branding-builder`). Como el repositorio es privado, Claude puede pedirte que conectes tu cuenta de GitHub.
+2. Añade un marketplace desde GitHub con `afmanu/branding-builder-installer` (o `https://github.com/afmanu/branding-builder-installer`).
 3. Instala **branding-builder**.
 
 El plugin se guarda en tu cuenta y sus skills funcionan en el chat, en Cowork y en Claude Code. Los agentes (investigador y revisor) solo se ejecutan en Cowork y Claude Code; en el chat, el método hace su trabajo directamente.
@@ -21,17 +19,15 @@ El plugin se guarda en tu cuenta y sus skills funcionan en el chat, en Cowork y 
 ### En Claude Code
 
 ```
-/plugin marketplace add afmanu/branding-builder
+/plugin marketplace add afmanu/branding-builder-installer
 /plugin install branding-builder@afmanu-branding
 ```
 
 Desde la versión 2.1.275 de Claude Code también se puede en un solo paso:
 
 ```
-/plugin install branding-builder --marketplace afmanu/branding-builder
+/plugin install branding-builder --marketplace afmanu/branding-builder-installer
 ```
-
-Para un repositorio privado, tu equipo necesita credenciales de GitHub guardadas: una clave SSH cargada en `ssh-agent`, o `gh auth login` seguido de `gh auth setup-git`. Sin clave SSH, define `CLAUDE_CODE_PLUGIN_PREFER_HTTPS=1`.
 
 ### Actualizaciones
 
